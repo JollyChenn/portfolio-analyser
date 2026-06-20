@@ -1,0 +1,10 @@
+{
+  "1155.KL": {"name": "Maybank",     "class": "MY Stock", "units": 500},
+  "5347.KL": {"name": "Tenaga",      "class": "MY Stock", "units": 300},
+  "1295.KL": {"name": "Public Bank", "class": "MY Stock", "units": 800},
+  "AAPL":    {"name": "Apple",       "class": "US Stock", "units": 20},
+  "MSFT":    {"name": "Microsoft",   "class": "US Stock", "units": 15},
+  "GOOGL":   {"name": "Alphabet",    "class": "US Stock", "units": 10},
+  "BTC-USD": {"name": "Bitcoin",     "class": "Crypto",   "units": 0.15},
+  "ETH-USD": {"name": "Ethereum",    "class": "Crypto",   "units": 2.0}
+}
